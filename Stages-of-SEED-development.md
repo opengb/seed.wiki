@@ -26,7 +26,8 @@ Now you need to switch the staging environment to use your image on docker-hub.
 4. Edit the image on line 28 and 65 (for `web` and `web-celery` resp.) to point to your new image name (copy the title of your image on hub.docker.com)
 5. Get back to the root directory on staging: `cd ..`
 6. Run `./stop-seed-docker` to stop the server
-7. Run `./start-seed-docker` to start the server up with the new image
+7. Run `./start-seed-docker` to start the server up with the new image.
+
 Your changes are now live on staging. Go to [https://seed-stg-001.opengb.com/](https://seed-stg-001.opengb.com/) to test it out.
 
 ## Deploy changes to production
